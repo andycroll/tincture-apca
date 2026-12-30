@@ -42,6 +42,10 @@ background.contrast_color(among: ["#1f2937", "white"], method: :apca)
 
 This is a port of [apca-w3](https://github.com/Myndex/apca-w3) 0.1.9 (algorithm 0.0.98G-4g), checked against its test values.
 
+## Versioning
+
+This gem follows [Semantic Versioning](https://semver.org). Only the latest release gets fixes, including security fixes.
+
 ## Development
 
 ```sh
